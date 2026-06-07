@@ -1,0 +1,22 @@
+{"properties": [
+  {
+    "name": "app.jwt.key-string",
+    "type": "java.lang.String",
+    "description": "A description for 'app.jwt.key-string'"
+  },
+  {
+    "name": "genai.api-key",
+    "type": "java.lang.String",
+    "description": "A description for 'genai.api-key'"
+  },
+  {
+    "name": "genai.endpoint",
+    "type": "java.lang.String",
+    "description": "A description for 'genai.endpoint'"
+  },
+  {
+    "name": "genai.model",
+    "type": "java.lang.String",
+    "description": "A description for 'genai.model'"
+  }
+]}
